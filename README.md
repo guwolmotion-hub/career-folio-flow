@@ -2,7 +2,7 @@
 
 스마일코리아 인사·교육·운영 지원용 사이트입니다. 예림임업 지원용 사이트의 디자인과 포트폴리오를 복사하고, 사용자가 제공한 스마일코리아 지원 문안을 바탕으로 소개·이력서·자기소개서를 수정했습니다.
 
-- 홈페이지: https://guwolmotion-hub.github.io/career-folio-flow/
+- 홈페이지: https://guwolmotion-hub.github.io/career-folio-smilekorea/
 - 콘텐츠: `profile.js`
 - 정적 메인 및 캐시 버전 갱신: `node build-static.cjs`
 - 경력 기간: 최신 제공 문안 기준 4년 7개월 (입·퇴사월은 미표기)
